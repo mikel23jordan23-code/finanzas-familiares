@@ -1,0 +1,6 @@
+﻿# src/finanzas_familiares/core/contracts.py
+from typing import Protocol, Any
+
+class ResumenFinancieroServiceProtocol(Protocol):
+    def movimientos_periodo(self) -> Any: ...
+    def resumen_mensual(self) -> Any: ...

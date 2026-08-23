@@ -1,0 +1,15 @@
+﻿# Entorno virtual
+.venv/
+# Salidas generadas
+outputs/
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+# Editor / OS
+.vscode/
+*.swp
+.DS_Store
+# Dependencias
+pip-wheel-metadata/
+*.egg-info/
